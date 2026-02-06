@@ -1,0 +1,27 @@
+body{
+  background-color: pink;
+}
+.container{
+  position: relative;
+  align-items: center;
+  text-align: center;
+  top: 180px;
+}
+button{
+  background-color: green;
+  border-radius: 10px;
+  padding: 5px;
+  margin: 5px;
+  width: 50px;
+  color: white;
+}
+input{
+  width: 200px;
+}
+.box{
+position: relative;
+background-color: azure;
+width: 250px;
+left: 600px;
+height: 200px;
+}
